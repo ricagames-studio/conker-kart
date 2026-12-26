@@ -1,7 +1,7 @@
 # 🏎️ Conker-Kart
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-[![Organization: Rica Soluções](https://img.shields.io/badge/Organization-ricasolucoes-orange.svg)](https://github.com/ricasolucoes)
+[![Organization: RicaGames Studio](https://img.shields.io/badge/Organization-ricagames--studio-orange.svg)](https://github.com/ricagames-studio)
 [![Built with SuperTuxKart](https://img.shields.io/badge/Engine-SuperTuxKart-green.svg)](https://supertuxkart.net)
 [![Blender 3D](https://img.shields.io/badge/3D%20Assets-Blender%205.x-orange.svg)](https://blender.org)
 [![Android](https://img.shields.io/badge/Platform-Android%20%7C%20Linux%20%7C%20macOS-brightgreen.svg)]()

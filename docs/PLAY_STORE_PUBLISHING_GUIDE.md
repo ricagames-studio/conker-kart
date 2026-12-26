@@ -55,7 +55,7 @@ Acelere em pistas cheias de perigos, saltos espetaculares, nitros e armadilhas h
 
 ℹ️ INFORMAÇÕES DE CÓDIGO ABERTO:
 Este jogo é desenvolvido pela Sierra Tecnologia e baseado no motor de código aberto SuperTuxKart (distribuído sob licença GNU General Public License v3). O código-fonte correspondente e todos os arquivos deste projeto estão disponíveis publicamente em:
-https://github.com/ricasolucoes/conker-kart
+https://github.com/ricagames-studio/conker-kart
 ```
 
 ---
